@@ -1,5 +1,30 @@
 # The Difference Between High-Level and Low-Level Languages
 
+## Low Level Languages
+
+### Machine Language
+
+
+### Assembly Language
+
+
+### C
+
+
+## High Level Languages
+
+### Python
+
+
+### C++
+
+
+### Java
+
+
+
+***
+
 content goes here
 
 
