@@ -2,36 +2,35 @@
 
 ## Low Level Languages
 
-### Machine Language
+#### Machine Language
 
 
-### Assembly Language
+#### Assembly Language
 
 
 
 
 ## High Level Languages
 
-### Python
+#### Python
 
+#### C++
 
-### C++
+#### C#
 
-### C#
+#### Java
 
-### Java
+#### Javascript
 
-### Javascript
+#### Ruby
 
-### Ruby
+#### Perl
 
-### Perl
+#### PHP
 
-### PHP
+#### GO
 
-### GO
-
-### Rust
+#### Rust
 
 ***
 
