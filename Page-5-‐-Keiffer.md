@@ -8,7 +8,6 @@
 ### Assembly Language
 
 
-### C
 
 
 ## High Level Languages
@@ -25,7 +24,6 @@
 
 ***
 
-content goes here
 
 
 [Table of Contents](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/Table-Of-Contents)
