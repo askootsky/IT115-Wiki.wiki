@@ -6,18 +6,3 @@ Summary goes here
 [Table of Contents](https://github.com/askootsky/IT115-Wiki/wiki/Table-Of-Contents)
 
 [Contact Us](https://github.com/askootsky/IT115-Wiki/wiki/Contact-Information)
-
-
-_
-
-![odin](https://github.com/kyrrahnork/IT115-wiki-assignment/blob/main/splash.jpg)
-
-<img src="https://github.com/kyrrahnork/IT115-wiki-assignment/blob/main/splash.jpg" alt="alt text" width=100>
-
-_
-<img src="https://github.com/kyrrahnork/IT115-wiki-assignment/blob/main/splash.jpg" alt="alt text" align="right" width=100>
-
-_
-<p align="center">
-<img src="https://github.com/kyrrahnork/IT115-wiki-assignment/blob/main/splash.jpg" alt="alt text" width=100>
-<p>
