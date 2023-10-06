@@ -2,7 +2,7 @@
 
 ![Computers are Cool](https://www.pngmart.com/files/3/Software-PNG-Picture.png)
 
-Summary goes here
+This wiki is a collaborative school project. Each page is 
 
 [Table of Contents](https://github.com/askootsky/IT115-Wiki/wiki/Table-Of-Contents)
 
