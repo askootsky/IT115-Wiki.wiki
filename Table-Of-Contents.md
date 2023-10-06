@@ -1,8 +1,8 @@
 # Table of Contents
 1. [Home Page](https://github.com/askootsky/IT115-Wiki/wiki)
-1. [[Artificial intelligence today and the future](https://github.com/askootsky/IT115-Wiki/wiki/Artificial-intelligence-today-and-the-future#artificial-intelligence-today-and-the-future)]
-1. [Page 2 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-2) - By: Author's Name
-1. [Page 3 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-3) - By: Author's Name
-1. [Page 4 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-4) - By: Author's Name
-1. [Contact Information](https://github.com/askootsky/IT115-Wiki/wiki/Contact-Information)
-1. [References & Resources](https://github.com/askootsky/IT115-Wiki/wiki/References-&-Resources)
+1. [Artificial intelligence today and the future](https://github.com/askootsky/IT115-Wiki/wiki/Artificial-intelligence-today-and-the-future#artificial-intelligence-today-and-the-future)
+1. [How Online Data is Compromised and What to Do](https://github.com/askootsky/IT115-Wiki/wiki/How-Online-Data-is-Compromised-and-What-to-Do#how-online-data-is-compromised-and-what-to-do)
+1. [The Difference Between High-Level and Low-Level Languages](https://github.com/askootsky/IT115-Wiki/wiki/Page-5-%E2%80%90-Keiffer#the-difference-between-high-level-and-low-level-languages)
+1. [The Evolution of Windows](https://github.com/askootsky/IT115-Wiki/wiki/The-Evolution-of-Windows#topic-title)
+1. [The History of AI](https://github.com/askootsky/IT115-Wiki/wiki/the-history-or-AI#topic-title)
+1. [Selecting the best VCS](https://github.com/askootsky/IT115-Wiki/wiki/What-is-The-Best-Version-Control-System-(VCS)-For-My-Project-And-Why-%E2%80%90-by-Lee-Welch#selecting-the-best-vcs)
