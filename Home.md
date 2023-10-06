@@ -6,7 +6,7 @@
 
 ***
 
-**This wiki is a collaborative school project. Each page tackles a different topic related to information technologies and programming. Feel free to explore and learn! **
+**This wiki is a collaborative school project. Each page tackles a different topic related to information technologies and programming. Feel free to explore and learn!**
 
 ## [Table of Contents](https://github.com/askootsky/IT115-Wiki/wiki/Table-Of-Contents)
 
