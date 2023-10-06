@@ -17,10 +17,21 @@
 
 ### C++
 
+### C#
 
 ### Java
 
+### Javascript
 
+### Ruby
+
+### Perl
+
+### PHP
+
+### GO
+
+### Rust
 
 ***
 
