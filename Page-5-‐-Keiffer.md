@@ -1,18 +1,24 @@
-# The Difference Between High-Level and Low-Level Languages
+<h1> The Difference Between High-Level and Low-Level Languages </h1>
 
-## Low Level Languages
+<h2> Low Level Languages </h2>
 
-#### Machine Language
+<p> Low-level programming language is very close to writing actual machine instructions. The functions in the language map closely to the processor instructions which means that there is very little or no abstraction in the computer's instruction set architecture. </p>
 
-
-#### Assembly Language
-
+<h4> Machine Language </h4>
 
 
+<h4> Assembly Language </h4> 
 
-## High Level Languages
+
+
+
+<h2> High Level Languages </h2>
 
 #### Python
+
+#### FORTRAN
+
+#### C
 
 #### C++
 
@@ -32,7 +38,7 @@
 
 #### Rust
 
-***
+<hr>
 
 
 
