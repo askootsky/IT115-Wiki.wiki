@@ -38,7 +38,13 @@ The C and C++ programming languages are under a middle-level language, in which 
 
 <hr>
 
+### Sources
 
+[JavaTPoint](https://www.javatpoint.com/what-is-a-low-level-language)
+
+[GeeksForGeeks](https://www.geeksforgeeks.org/difference-between-high-level-and-low-level-languages/)
+
+<hr>
 
 [Table of Contents](https://github.com/askootsky/IT115-Wiki/wiki/Table-Of-Contents)
 
