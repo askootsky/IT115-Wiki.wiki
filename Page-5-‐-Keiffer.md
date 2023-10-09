@@ -3,8 +3,10 @@
 <h2> Low Level Languages </h2>
 
 <p> Low-level programming language is very close to writing actual machine instructions. The functions in the language map closely to the processor instructions, which means that there is very little or no abstraction of programming ideas. Low-level code is often cryptic in comparison to high-level languages, and it is more difficult to understand the programming due to its unreadability. </p>
-<p>Advantages of low-level languages:</p>
-* Allow a programmer to create optimized programs
+<p>Advantages of low-level languages: </p>
+
+* Allow a programmer to create optimized programs.
+
 * When a computer system has limited resources (processing power and memory) low-level languages allow a programmer to more directly control how the resources are allocated.
 
 <h4> Machine Language </h4>
