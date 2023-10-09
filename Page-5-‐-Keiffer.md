@@ -20,6 +20,7 @@
    * Some examples of a peripheral device requiring a device driver: keyboard, mouse, speakers, printer, monitor, and microphone.
 
 <p>Disadvantages of low-level languages:</p>
+
 * To write in low-level language, the programmer must have a deep understanding of the hardware used as it is more difficult to write in low-level languages.
 * Programs written in low-level language are not portable in that they are specific to a particular instruction set.
 * Low-level languages do not have the libraries of functions that can be imported and used by programmers that high-level languages have. The programmer has to write every process and function they need for the program.
