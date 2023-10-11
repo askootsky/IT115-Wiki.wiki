@@ -1,5 +1,5 @@
 The History of AI: 1950 Allen Touring created what we call the Touring test 
-Allen Assennoff created the 3 laws of Robotics
+1950Allen Assennoff created the 3 laws of Robotics
 1951 first AI based program 
 1955 first self playing game programing game ever made 
 1955 First self playing programing game ever made 
