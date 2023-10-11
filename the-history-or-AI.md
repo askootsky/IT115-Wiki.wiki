@@ -1,5 +1,5 @@
-The History of AI: 1950 Allen Touring created what we call the Touring test 
-1950**this is bold text**
+**The History of **AI: 1950 Allen Touring created what we call the Touring test 
+1950
 
 Allen Assennoff created the 3 laws of Robotics
 1951 first AI based program 
