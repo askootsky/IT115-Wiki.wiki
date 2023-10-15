@@ -9,6 +9,14 @@
 
 * When a computer system has limited resources (processing power and memory) low-level languages allow a programmer to more directly control how the resources are allocated.
 
+<p>Disadvantages of low-level languages:</p>
+
+* To write in low-level language, the programmer must have a deep understanding of the hardware used as it is more difficult to write in low-level languages.
+
+* Programs written in low-level language are not portable in that they are specific to a particular instruction set.
+
+* Low-level languages do not have the libraries of functions that can be imported and used by programmers that high-level languages have. The programmer has to write every process and function they need for the program.
+
 <p>Uses for low-level languages:</p>
 
 * Embedded systems are computer systems with a dedicated function. 
@@ -18,12 +26,6 @@
 * Device Drivers are programs that allow a computer to interact with peripheral devices.
    * Low-level languages allow precise control of a piece of hardware and that is why they are used for device drivers. A device driver written in a low-level language allows the CPU to communicate with the peripheral directly, receiving data and issuing commands quickly and efficiently.
    * Some examples of a peripheral device requiring a device driver: keyboard, mouse, speakers, printer, monitor, and microphone.
-
-<p>Disadvantages of low-level languages:</p>
-
-* To write in low-level language, the programmer must have a deep understanding of the hardware used as it is more difficult to write in low-level languages.
-* Programs written in low-level language are not portable in that they are specific to a particular instruction set.
-* Low-level languages do not have the libraries of functions that can be imported and used by programmers that high-level languages have. The programmer has to write every process and function they need for the program.
 
 
 <h4> Machine Language </h4>
@@ -37,6 +39,8 @@
 
 <h2> High Level Languages </h2>
 
+<p>High-level language is a user-friendly programming language that allow programmers to write programs with a lot of abstraction that are independent of the machine/computer. High <p/>
+
 #### Python
 
 #### FORTRAN
@@ -47,7 +51,7 @@ The C and C++ programming languages are under a middle-level language, in which 
 
 #### Java
 
-#### Javascript
+#### JavaScript
 
 #### Ruby
 
@@ -63,7 +67,9 @@ The C and C++ programming languages are under a middle-level language, in which 
 
 ### Sources
 
-[Java T Point](https://www.javatpoint.com/what-is-a-low-level-language)
+[Java T Point Source #1](https://www.javatpoint.com/what-is-a-low-level-language)
+
+[Java T Point Source #2](https://www.javatpoint.com/classification-of-programming-languages)
 
 [Geeks For Geeks](https://www.geeksforgeeks.org/difference-between-high-level-and-low-level-languages/)
 
