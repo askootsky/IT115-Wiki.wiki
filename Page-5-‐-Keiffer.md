@@ -59,9 +59,13 @@
 
 * High-level languages generally have slower execution time because they require more processing time to convert their code into machine code.
 
-<p>Uses for high-level languages:</p>
+<p>Some common uses for high-level languages:</p>
 
-*
+* Web development
+* Scientific Computing
+* Data analysis
+* Artificial Intelligence
+* Video game development
 
 #### Python
 
