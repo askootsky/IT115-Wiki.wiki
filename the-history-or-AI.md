@@ -1,6 +1,6 @@
- 1950 Allen Touring started the Touring Test which means the imatation test , the ability to exhibit human intelligence through a computer
+ 1950 **Allen Touring** started the Touring Test which means the imatation test , the ability to exhibit human intelligence through a computer
 
- Allan Assenoff created the Laws of robotics
+ **Allan Assenoff** created the Laws of robotics
 
    During this time there were other scientists that were as interested in artificial intelligence as Assenoff. He created what we know as the 3 laws of robotics. here is a quick meaning of what this mean "A robot may not injure a human being or, through inaction, allow a human being to come to harm. A robot must obey orders given to it by human beings except where such orders would conflict with the First Law"(Auburn University).  A robot must protect its own existence as long as such protection does not conflict with the First or Second Law Auburn University.As we moved forward with the curiosity of artificial intelligence there were other parts of history to follow.
 
