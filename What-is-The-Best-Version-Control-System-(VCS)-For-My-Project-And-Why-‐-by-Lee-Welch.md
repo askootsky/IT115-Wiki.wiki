@@ -1,26 +1,31 @@
-# Selecting the best VCS 
+<h1> Selecting the best VCS </h1>
+<h2> What is a Version Control System?
+<p> Before exploring which Version Control System is best, we should first establish what a Version Control System is.  
 
-What are the most popular Version Control Systems in 2023? ([source](https://www.accuwebhosting.com/blog/best-version-control-systems/))
+<h2> What are the most popular Version Control Systems in 2023? <a href="https://www.accuwebhosting.com/blog/best-version-control-systems/">(source)</a></h2>
 
-* Git<p align="right"> ![alt text](https://git-scm.com/images/logos/1color-orange-lightbg@2x.png "Git logo") </p>
 
-* SVN (Apache Subversion)
+<ul>
+<li><p>Git <img align="center" width="150" height="51" src="https://git-scm.com/images/logos/1color-orange-lightbg@2x.png"></p></li>
 
-* Bitbucket
+<li>SVN (Apache Subversion) <img align="center" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU"></li>
 
-* Mercurial
+<li>Bitbucket</li>
 
-* Perforce
+<li>Mercurial</li>
 
-* Bazaar
+<li>Perforce</li>
 
-* AWS CodeCommit
+<li>Bazaar</li>
 
-* TFVC (Team Foundation Version Control)
+<li>AWS CodeCommit</li>
 
-* Beanstalk
+<li>TFVC (Team Foundation Version Control)</li>
 
-* RCS (Revision Control system)
+<li>Beanstalk</li>
+
+<li>RCS (Revision Control system)</li>
+</ul>
 
 
 
