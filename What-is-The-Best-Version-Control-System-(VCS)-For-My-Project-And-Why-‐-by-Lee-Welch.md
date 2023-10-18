@@ -21,6 +21,17 @@
 <h4>SVN (Apache Subversion)</h4> <img align="right" width="111" height="75" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU">
 <p align="left">Apache Subversion (commonly referred to as SVN) was developed by the Apache Software Foundation. SVN is a centralized version control system that allows developers to manage changes to their software projects over time. It is distributed under the Apache License, an open-source license allowing users to use, modify and distribute the software freely. Subversion helps developers to manage their source code, documentation, and other digital assets. It enables multiple developers to collaborate on the same codebase simultaneously and provides a centralized repository for storing all code versions. This makes it easier to manage changes, collaborate with others, and maintain a clear history of all modifications made to the code.</p>
 
+<p>Pros</p>
+<ul>
+<li>Centralized model simplifies administration</li>
+<li>Mature and stable</li>
+<li>Excellent GUI options</li>
+</ul>
+<p>Cons of Subversion</p>
+<ul>
+<li>Centralized model can limit collaboration</li>
+<li>Slower performance with large repositories</li>
+</ul>
 
 
 
@@ -33,7 +44,19 @@
 
 Perforce Helix Core
 
-<li>Bazaar</li>
+<h4>Bazaar</h4>
+<p>Bazaar is a distributed version control system that allows developers to manage project changes over time. Canonical – the company behind the Ubuntu Linux distribution initially developed this software, and now the Bazaar team maintains the same.In Bazaar, the entire repository is distributed among all the developers with a working copy. Each developer has their local copy of the repository, and changes can be made independently without affecting the main codebase until they are merged. Bazaar allows users to work with both centralized and decentralized workflows. It supports remote branches and local branches, allowing developers to work in a distributed fashion while still being able to collaborate on a central repository.</p>
+<p>Pros</p>
+<ul>
+<li>Easy to learn and use</li>
+<li>Flexible, supporting both centralized and distributed workflows</li>
+<li>Good GUI options</li>
+</ul>
+<p>Cons</p>
+<ul>
+<li>Development has slowed down</li>
+<li>Smaller community and fewer resources</li>
+</ul>
 
 <li>AWS CodeCommit</li>
 
