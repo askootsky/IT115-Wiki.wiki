@@ -40,11 +40,23 @@
 <h4>Mercurial</h4>
 <img align="right" width="142" height="88" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAwTtQ_xa8zOb1rGca6tVVyLiA8_ZE6ST0Q&usqp=CAU">
 <p align="left">Matt Mackall, the creator of Mercurial, announced the project on April 19, 2005, in response to the announcement by Bitmover that they were withdrawing the free version of BitKeeper. The Linux kernel project had used BitKeeper for version control, and the loss of the free version prompted Mackall to create a replacement system. Mercurial was developed as a distributed version control system and is written in Python with similar aims to Git, initiated by Linus Torvalds just a few days earlier. Both Git and Mercurial have since become popular choices for version control in software development projects. Mercurial distributed nature allows for more flexibility and robustness in collaborative development. Every developer has a complete copy of their code repository, including the entire history of changes. The advanced branching and merging capabilities make it easier for developers to manage changes and work on multiple project versions simultaneously. The integrated web interface also simplifies the process of accessing and sharing project data.</p>
+<p>Pros</p>
+<ul>
+<li>Easy to learn and use</li>
+<li>Efficient handling of large projects</li>
+<li>Extensible with plugins</li>
+</ul>
+<p>Cons</p>
+<ul>
+<li>Less popular than Git</li>
+<li>Limited third-party integrations</li>
+</ul>
 
 
 Perforce Helix Core
 
 <h4>Bazaar</h4>
+<img align="right" width="111" height="113.5" src="https://i.imgur.com/OHrNezK.png">
 <p>Bazaar is a distributed version control system that allows developers to manage project changes over time. Canonical – the company behind the Ubuntu Linux distribution initially developed this software, and now the Bazaar team maintains the same.In Bazaar, the entire repository is distributed among all the developers with a working copy. Each developer has their local copy of the repository, and changes can be made independently without affecting the main codebase until they are merged. Bazaar allows users to work with both centralized and decentralized workflows. It supports remote branches and local branches, allowing developers to work in a distributed fashion while still being able to collaborate on a central repository.</p>
 <p>Pros</p>
 <ul>
@@ -58,16 +70,9 @@ Perforce Helix Core
 <li>Smaller community and fewer resources</li>
 </ul>
 
-<li>AWS CodeCommit</li>
-
-<li>TFVC (Team Foundation Version Control)</li>
-
-<li>Beanstalk</li>
-
-<li>RCS (Revision Control system)</li>
-</ul>
 
 <h2>Which VCS is Best for My Project?</h2>
+<p>
 
 
 <h3> Sources</h3>
