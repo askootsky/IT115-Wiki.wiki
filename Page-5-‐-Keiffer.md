@@ -71,7 +71,7 @@
 
 Python is an interpreted, object-oriented, high-level programming language with dynamic semantics. Its high-level built-in data structures, combined with dynamic typing and dynamic binding, make it very desirable for Rapid Application Development, as well as for use as a scripting or glue language to connect existing components together. Python’s simple, easy-to-learn syntax emphasizes readability, lowering the cost of program maintenance. Python supports modules and packages, which promotes program modularity and code reuse. The Python interpreter and extensive standard library are freely distributable and available in source or binary form for all major platforms.
 
-#### C, C++, and C#
+#### C and C++
 
 The C and C++ programming languages are under a middle-level language, in which they provide the least degree of abstraction to performance and efficiency for the least amount of money. The abstractions like macros, lambda functions, and classes allow programmers use use complex functionality in programming without writing more complex code.
 
