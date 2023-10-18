@@ -12,9 +12,10 @@
 <li><h4>SVN (Apache Subversion)</h4> <img align="right" width="111" height="75" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU">
 <p align="left">Subversion (SVN) is an open-source version control system that maintains source code in a central server; anyone looking to change code accesses these files from clients. This client server model is an older style, compared to the distributed model git uses, where changes can be stored locally then distributed to the central history (and other branches) when pushed to an upstream repository. In fact, SVN build on historical version control—it was initially intended to be a mostly compatible successor to CVS (Concurrent Versions System), which is itself a front end and expansion to Revision Control System (RCS), initially released way back in 1982.</p></li>
 
-<li>Bitbucket</li>
-
-<li>Mercurial</li>
+<li><h4>Mercurial</h4>
+<img align="right" width="142" height="88" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAwTtQ_xa8zOb1rGca6tVVyLiA8_ZE6ST0Q&usqp=CAU">
+<p align="left">Mercurial is another open-source version control system that is free, cross-platform, decentralized, and easy to learn. Mercurial is written in Python and requires all add-ons to be written in the same language. Mercurial’s philosophy is that “history is permanent and sacred.” and because of that Mercurial includes only one single command that can alter history: hg rollback. This command will “undo” the last pull or commit, but will never touch anything further back.</p>
+</li> 
 
 <li>Perforce</li>
 
@@ -30,8 +31,10 @@
 </ul>
 
 <h3> Sources</h3>
+
 <a href="https://www.g2.com/categories/version-control-software
 ">G2</a> 
+
 <a href="https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/
 ">Stack Overflow</a> 
 
