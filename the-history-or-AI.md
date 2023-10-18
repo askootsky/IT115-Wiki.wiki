@@ -16,7 +16,7 @@ In **2011** Siri,Google and Cortana which are voice responsive softwares were co
 
 In **2015** Elon Musk offers **1 billion dollars** in donations to open **AI15** which was a tech company that used algorithms to generate speech that sounds human. **2016** Googles "**DeepMind**" which is a British American research **AI** lab defeats **AlphaGo** which is considered a highly functional computer board game is defeated by **Googles DeepMind**. **A.I**. will continue to create powerful **computer activity** , **explosive data**, and increase **communication infrastructure**, exposing this type of communication has just begun and as we know the **internet** and **mobile devices** they are now will be taken to another level sooner than we think!.
 
-* the father of AI
+
 
 
 
