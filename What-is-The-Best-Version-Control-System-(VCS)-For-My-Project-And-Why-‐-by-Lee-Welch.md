@@ -1,23 +1,37 @@
 <h1> Selecting the best VCS </h1>
 <h2> What is a Version Control System?
-<p> Before exploring which Version Control System is best, we should first establish what a Version Control System is. Version control software, also known as revision control or source control systems, is used to track changes to software development projects, and allow team members to change and collaborate on the same files. Version control software allows developers to work simultaneously on code and isolate their own work through what are known as branches. 
+<p> Before exploring which Version Control System is best, we should first establish what a Version Control System is. Version control software, also known as revision control or source control systems, is used to track changes to software development projects, and allow team members to change and collaborate on the same files. Version control software allows developers to work simultaneously on code and isolate their own work through branches. 
 
 <h2> What are the most popular Version Control Systems in 2023?</h2>
 
-
+<h4>Git</h4> <img align="right" width="150" height="51" src="https://git-scm.com/images/logos/1color-orange-lightbg@2x.png">
+<p>Git is an open-source and widely used distributed version control system. Linus Torvalds initially created it in 2005 to manage the development of the Linux kernel. Yet, over time, it became one of the software industry’s most popular version control systems. Git provides tools for committing changes, branching, and merging code. Git branches are cheap and easy to merge while collaborating with other developers, as well as creating and managing repositories of their source code. With its distributed model, developers can work independently on code and merge their changes later.</p>
+<p>Pros</p>
 <ul>
-<li><h4>Git</h4> <img align="right" width="150" height="51" src="https://git-scm.com/images/logos/1color-orange-lightbg@2x.png">
-<p>Git is an open-source and widely used distributed version control system. Linus Torvalds initially created it in 2005 to manage the development of the Linux kernel. Yet, over time, it became the software industry’s one of the most popular version control systems. Git provides tools for committing changes, branching, and merging code. Git branches are cheap and easy to merge while collaborating with other developers, as well as creating and managing repositories of their source code. With its distributed model, developers can work independently on code and merge their changes later.</p></li>
+<li>Widely used and well-supported</li>
+<li>Distributed model allows for easy collaboration</li>
+<li>Easy branching and merging</li>
+</ul>
+<p>Cons</p>
+<ul>
+<li>Steeper learning curve for beginners</li>
+<li>Limited GUI options</li>
+</ul>
 
-<li><h4>SVN (Apache Subversion)</h4> <img align="right" width="111" height="75" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU">
-<p align="left">Subversion (SVN) is an open-source version control system that maintains source code in a central server; anyone looking to change code accesses these files from clients. This client server model is an older style, compared to the distributed model git uses, where changes can be stored locally then distributed to the central history (and other branches) when pushed to an upstream repository. In fact, SVN build on historical version control—it was initially intended to be a mostly compatible successor to CVS (Concurrent Versions System), which is itself a front end and expansion to Revision Control System (RCS), initially released way back in 1982.</p></li>
+<h4>SVN (Apache Subversion)</h4> <img align="right" width="111" height="75" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU">
+<p align="left">Apache Subversion (commonly referred to as SVN) was developed by the Apache Software Foundation. SVN is a centralized version control system that allows developers to manage changes to their software projects over time. It is distributed under the Apache License, an open-source license allowing users to use, modify and distribute the software freely. Subversion helps developers to manage their source code, documentation, and other digital assets. It enables multiple developers to collaborate on the same codebase simultaneously and provides a centralized repository for storing all code versions. This makes it easier to manage changes, collaborate with others, and maintain a clear history of all modifications made to the code.</p>
 
-<li><h4>Mercurial</h4>
+
+
+
+
+
+<h4>Mercurial</h4>
 <img align="right" width="142" height="88" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAwTtQ_xa8zOb1rGca6tVVyLiA8_ZE6ST0Q&usqp=CAU">
-<p align="left">Mercurial is another open-source version control system that is free, cross-platform, decentralized, and easy to learn. Mercurial is written in Python and requires all add-ons to be written in the same language. Mercurial’s philosophy is that “history is permanent and sacred.” and because of that Mercurial includes only one single command that can alter history: hg rollback. This command will “undo” the last pull or commit, but will never touch anything further back.</p>
-</li> 
+<p align="left">Matt Mackall, the creator of Mercurial, announced the project on April 19, 2005, in response to the announcement by Bitmover that they were withdrawing the free version of BitKeeper. The Linux kernel project had used BitKeeper for version control, and the loss of the free version prompted Mackall to create a replacement system. Mercurial was developed as a distributed version control system and is written in Python with similar aims to Git, initiated by Linus Torvalds just a few days earlier. Both Git and Mercurial have since become popular choices for version control in software development projects. Mercurial distributed nature allows for more flexibility and robustness in collaborative development. Every developer has a complete copy of their code repository, including the entire history of changes. The advanced branching and merging capabilities make it easier for developers to manage changes and work on multiple project versions simultaneously. The integrated web interface also simplifies the process of accessing and sharing project data.</p>
 
-<li>Perforce</li>
+
+Perforce Helix Core
 
 <li>Bazaar</li>
 
@@ -30,6 +44,9 @@
 <li>RCS (Revision Control system)</li>
 </ul>
 
+<h2>Which VCS is Best for My Project?</h2>
+
+
 <h3> Sources</h3>
 
 <a href="https://www.g2.com/categories/version-control-software
@@ -37,6 +54,8 @@
 
 <a href="https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/
 ">Stack Overflow</a> 
+
+<a href="https://www.sitepoint.com/best-free-version-control-software/">Sitepoint</a> 
 
 
 [Table of Contents](https://github.com/askootsky/IT115-Wiki/wiki/Table-Of-Contents)
