@@ -5,7 +5,7 @@
 <h2> Overview of Some of the Most Popular VCS</h2>
 <p><i> In order to select the best VCS for a project, it's important to understand the advantages and disadvantages of each.</i></p>
  
-<h4>Git</h4> <img align="right" width="150" height="51" src="https://git-scm.com/images/logos/1color-orange-lightbg@2x.png">
+<h4>Git</h4> <img align="right" width="233" height="79" src="https://git-scm.com/images/logos/1color-orange-lightbg@2x.png">
 <p>Git is an open-source and widely used distributed version control system. Initially created by Linus Torvalds to manage the development of the Linux kernel, it has over time become one of the software industry’s most popular version control systems. Git provides tools for committing changes, branching, and merging code. Git branches are fast and easy to merge while collaborating with other developers, as well as creating and managing repositories of their source code. With its distributed model, developers can work independently on code and merge their changes later.</p>
 <p><b>Pros</b></p>
 <ul>
@@ -20,7 +20,8 @@
 </ul>
 <p><b>Why use Git?</b>Use Git when you need numerous contributors to work in parallel, where you expect lots of potential merge conflicts, and when you need contributors to be able to work locally offline. Because it handles merge conflicts, Git makes sense for most open-source projects, where contributors often work without external coordination. Git shines in a wide range of environments with complex codebases and distributed teams.</p>
 
-<h4>SVN (Apache Subversion)</h4> <img align="right" width="111" height="75" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU">
+
+<h4>SVN (Apache Subversion)</h4> <img align="right" width="166" height="112" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU">
 <p align="left">Apache Subversion (commonly referred to as SVN) was developed by the Apache Software Foundation. SVN is a centralized version control system that allows developers to manage changes to their software projects over time. It is distributed under the Apache License, an open-source license allowing users to use, modify and distribute the software freely. Subversion helps developers to manage their source code, documentation, and other digital assets. It enables multiple developers to collaborate on the same codebase simultaneously and provides a centralized repository for storing all code versions. This makes it easier to manage changes, collaborate with others, and maintain a clear history of all modifications made to the code.</p>
 
 <p><b>Pros</b></p>
@@ -37,10 +38,8 @@
 <p><b>Why use SVN?</b> Use SVN when you need a VCS that favors top-down management, easy contributions, and does not require you to work entirely offline. SVN often comes out on top for enterprise usage specifically for its granular access control, and it is the clear choice if you need to set up security hierarchies. </p>
 
 
-
-
 <h4>Mercurial</h4>
-<img align="right" width="142" height="88" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAwTtQ_xa8zOb1rGca6tVVyLiA8_ZE6ST0Q&usqp=CAU">
+<img align="right" width="213" height="132" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAwTtQ_xa8zOb1rGca6tVVyLiA8_ZE6ST0Q&usqp=CAU">
 <p align="left">Matt Mackall, the creator of Mercurial, announced the project on April 19, 2005, in response to the announcement by Bitmover that they were withdrawing the free version of BitKeeper. The Linux kernel project had used BitKeeper for version control, and the loss of the free version prompted Mackall to create a replacement system. Mercurial was developed as a distributed version control system and is written in Python with similar aims to Git, initiated by Linus Torvalds just a few days earlier. Both Git and Mercurial have since become popular choices for version control in software development projects. Mercurial distributed nature allows for more flexibility and robustness in collaborative development. Every developer has a complete copy of their code repository, including the entire history of changes. The advanced branching and merging capabilities make it easier for developers to manage changes and work on multiple project versions simultaneously. The integrated web interface also simplifies the process of accessing and sharing project data.</p>
 <p><b>Pros</b></p>
 <ul>
