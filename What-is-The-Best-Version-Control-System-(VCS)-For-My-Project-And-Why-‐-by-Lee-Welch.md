@@ -83,7 +83,7 @@ Perforce Helix Core
 <a href="https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/
 ">Stack Overflow</a> 
 
-<a href="https://www.sitepoint.com/best-free-version-control-software/">Sitepoint</a> 
+<a href="https://www.sitepoint.com/best-free-version-control-software/" target="_blank">Sitepoint</a> 
 
 
 [Table of Contents](https://github.com/askootsky/IT115-Wiki/wiki/Table-Of-Contents)
