@@ -21,7 +21,7 @@
 <li>Steeper learning curve for beginners</li>
 <li>Limited GUI options</li>
 </ul>
-<p><b>Best for:</b> Projects where collaborators would benefit from the full local history and ability to work offline that the distributed model provides, projects with a focus on collaboration, and projects   </p>
+<p><b>Why use Git?</b>Use Git when you need numerous contributors to work in parallel, where you expect lots of potential merge conflicts, and when you need contributors to be able to work locally offline. Because it handles merge conflicts, Git makes sense for most open-source projects, where contributors often work without external coordination. Git shines in a wide range of environments with complex codebases and distributed teams.</p>
 
 <h4>SVN (Apache Subversion)</h4> <img align="right" width="111" height="75" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU">
 <p align="left">Apache Subversion (commonly referred to as SVN) was developed by the Apache Software Foundation. SVN is a centralized version control system that allows developers to manage changes to their software projects over time. It is distributed under the Apache License, an open-source license allowing users to use, modify and distribute the software freely. Subversion helps developers to manage their source code, documentation, and other digital assets. It enables multiple developers to collaborate on the same codebase simultaneously and provides a centralized repository for storing all code versions. This makes it easier to manage changes, collaborate with others, and maintain a clear history of all modifications made to the code.</p>
@@ -34,10 +34,10 @@
 </ul>
 <p>Cons</p>
 <ul>
-<li>Centralized model can limit collaboration</li>
+<li>Centralized model can limit collaboration, and potentially create a single point of failure for a project</li>
 <li>Slower performance with large repositories</li>
 </ul>
-<p><b>Best for:</b> Projects that prioritize GUI, smaller repositories, and projects </p>
+<p><b>Why use SVN?</b> Use SVN when you need a VCS that favors top-down management, easy contributions, and does not require you to work entirely offline. SVN often comes out on top for enterprise usage specifically for its granular access control, and it is the clear choice if you need to set up security hierarchies. </p>
 
 
 
@@ -56,34 +56,24 @@
 <li>Less popular than Git</li>
 <li>Limited third-party integrations</li>
 </ul>
-<p><b>Best for:</b> oo </p>
-
-<h4>Bazaar</h4>
-<img align="right" width="111" height="113.5" src="https://i.imgur.com/OHrNezK.png">
-<p>Bazaar is a distributed version control system that allows developers to manage project changes over time. Canonical – the company behind the Ubuntu Linux distribution initially developed this software, and now the Bazaar team maintains the same.In Bazaar, the entire repository is distributed among all the developers with a working copy. Each developer has their local copy of the repository, and changes can be made independently without affecting the main codebase until they are merged. Bazaar allows users to work with both centralized and decentralized workflows. It supports remote branches and local branches, allowing developers to work in a distributed fashion while still being able to collaborate on a central repository.</p>
-<p>Pros</p>
-<ul>
-<li>Easy to learn and use</li>
-<li>Flexible, supporting both centralized and distributed workflows</li>
-<li>Good GUI options</li>
-</ul>
-<p>Cons</p>
-<ul>
-<li>Development has slowed down</li>
-<li>Smaller community and fewer resources</li>
-</ul>
-<p><b>Best for:</b>  </p>
+<p><b>Why use Mercurial?</b> While Mercurial is a Distributed VCS like Git, it has many strengths that may make it a better choice for some projects. Mercurial's big advantage is that it’s easy to learn and use, which is useful for less-technical content contributors. The syntax is simpler, and the documentation is easier to understand. Furthermore, it works the way a tool should — you don’t think about it while using it. Mercurial is safer for less experienced users because it doesn’t allow you to change history. You can only change your last commit with “hg commit – amend”
+ </p>
 
 
 <h3> Sources</h3>
 
+[Atlassian](https://www.atlassian.com/git/tutorials/why-git#:~:text=In%20addition%2C%20Git%20is%20very,your%20own%20open%20source%20code.)
+
 [G2](https://www.g2.com/categories/version-control-software)
 
-[Stack Overflow](https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/)
+[Linode](https://www.linode.com/docs/guides/svn-vs-git/)
+
+[Perforce](https://www.perforce.com/blog/vcs/mercurial-vs-git-how-are-they-different#:~:text=Git%20Is%20More%20Complex%2C%20With%20More%20Commands&text=Its%20documentation%20is%20also%20harder,intuitive%20GUI%20to%20accompany%20it.)
 
 [Sitepoint](https://www.sitepoint.com/best-free-version-control-software)
 
-[Atlassian](https://www.atlassian.com/git/tutorials/why-git#:~:text=In%20addition%2C%20Git%20is%20very,your%20own%20open%20source%20code.)
+[Stack Overflow](https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/)
+
 
 <hr>
 
