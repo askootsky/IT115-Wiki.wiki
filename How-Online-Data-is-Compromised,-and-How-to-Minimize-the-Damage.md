@@ -4,19 +4,19 @@ By Austin Skootsky
 
 ## What is Online Data?
 
-'Online data' is a broad umbrella term that can refer to any and all information accessible through the Internet. Usually, though, when discussing online data, we are concerned with a subset, 'personal data.' Personal data refers to "any information that relates to an identified or identifiable living individual."  [1](https://commission.europa.eu/law/law-topic/data-protection/reform/what-personal-data_en)
+'Online data' is a broad umbrella term that can refer to any information accessible through the Internet. Usually when discussing online data, we are concerned with a subset, 'personal data.' Personal data refers to "any information that relates to an identified or identifiable living individual."  [1](https://commission.europa.eu/law/law-topic/data-protection/reform/what-personal-data_en)
 
 Online personal data can be broadly separated into two buckets: data that is **stored online**, and data that is **generated online**.
 
 ### Data Stored Online 
-Data stored online refers to personal data that would theoretically still exist even if the Internet did not. Examples include:
+Data stored online refers to personal data that would still exist even if the Internet did not. Examples include:
 * Social security numbers
 * Banking information
 * Health records
 * DMV records
 * Academic records    
 
-These are all examples of personal data that are not necessarily created online, but which are now usually stored online in some fashion. For example, nearly every hospital has an online patient portal now, which is only possible by hosting your health information online.
+These are all examples of personal data that are not necessarily created online, but which are now often stored online in some fashion. For example, nearly every hospital has an online patient portal now, which is only possible by hosting your health records online.
 
 ### Data Generated Online  
 Data generated online refers to personal data that is specifically produced by and through the use of the Internet, apps, and smart devices. Examples include:
@@ -28,7 +28,7 @@ Data generated online refers to personal data that is specifically produced by a
   
 In general, any and all activity conducted online *can* be captured as personal data. For example, even minute actions such as where you move your mouse or what you click on may be recorded.
 
-While the distinction between these two types may seem pedantic now, it actually has quite a bit of bearing on how a particular kind of personal data may be compromised and what an individual can, or can't, do about it. For example, several kinds of data stored online, such as medical records, have legal restrictions on who can use and monetize that information, while most kinds of data generated online do not.
+While the distinction between these two types may seem pedantic, it actually has quite a bit of bearing on how a particular kind of personal data may be compromised and what an individual can, or can't, do about it. For example, several kinds of data stored online, such as medical records, have legal restrictions on who can use and monetize that information, while most kinds of data generated online do not.
 
 ## How Does Data Get Compromised?
 
@@ -41,9 +41,9 @@ There are many ways this can happen:
 * Card Fraud (CARD)
     * Credit or debit card information is stolen without hacking, such as with a skimming device at an ATM
 * Hacking (HACKING)
-    * An outsider accesses the information directly
+    * An outsider accesses the information directly, such as someone knowing your account password
 * Insider (INSD)
-    * Someone within the organization steals or leaks the information
+    * Someone within an organization steals or leaks the information
 * Physical (PHYS)
     * A physical version of the information, such as a paper document, is lost, stolen, or leaked
 * Portable Device (PORT)
@@ -53,7 +53,7 @@ There are many ways this can happen:
 * Unintended Disclosure (DISC)
     * The information is released without a hack, physical loss, or other intentional breach, such as private information accidentally getting posted publicly
 * Unknown (UNKN)
-    * A security breach occurred, but the process is unknown
+    * A data breach occurred, but the process is unknown
 
 For those curious, here is a chart taken from [privacyrights.org](https://privacyrights.org/data-breaches) showing how many times each of the above kinds of breaches have been publicly reported within the United States between February 2005 — February 2022:
 
@@ -65,9 +65,9 @@ Perhaps the most memorable data breach in recent memory was the Cambridge Analyt
 
 While uninformed data collection may not fall under a strict definition of 'compromised data,' it still represents a situation in which personal data we may not want known is being collected and used without consent. Furthermore, data collection is big business: in 2018, for example, American companies spent $19 billion on data acquisition and analysis. [2](https://www.wired.com/story/wired-guide-personal-data-collection/) So even though this activity is usually perfectly legal, the extent to which it occurs means it's worth having a critical eye.
 
-One way uninformed data collection occurs is through data brokers, companies that "collect information about consumers, and then sell that data (or analytic scores, or classifications made based on that data) to other data brokers, companies, and/or individuals." [5](https://www.vice.com/en/article/bjpx3w/what-are-data-brokers-and-how-to-stop-my-private-data-collection) Data brokers access all sorts of publicly available personal data, such as property records, marriages, browsing histories, and social media posts, in order to establish data bases of consumer data. Data brokers may be simply buying and selling data, or they may be a subsidiary of a larger company. For example, insurance companies may hire data brokers to investigate individuals who have insurance policies in order to verify whether the policy holder has been truthful about their life.
+One way uninformed data collection occurs is through data brokers, companies that "collect information about consumers, and then sell that data (or analytic scores, or classifications made based on that data) to other data brokers, companies, and/or individuals." [5](https://www.vice.com/en/article/bjpx3w/what-are-data-brokers-and-how-to-stop-my-private-data-collection) Data brokers access all sorts of publicly available personal data, such as property records, marriages, browsing histories, and social media posts, in order to establish data bases of consumer data. Data brokers may simply buy and sell data directly, or they may be a subsidiary of a larger company. For example, insurance companies may hire data brokers to investigate individuals who have insurance policies in order to verify whether the policy holder has been truthful about their life.
 
-Another way data is collected without consent is by websites themselves. As mentioned above, [data generated online](https://github.com/askootsky/IT115-Wiki/wiki/How-Online-Data-is-Compromised%2C-and-How-to-Minimize-the-Damage/_edit#data-generated-online) is the information you generate through the use of sites and apps. There are several kinds of trackers that may be used, though this list is not exhaustive: [2](https://www.wired.com/story/wired-guide-personal-data-collection/) [6](https://www.washingtonpost.com/technology/2019/10/31/think-youre-anonymous-online-third-popular-websites-are-fingerprinting-you/)
+Another way data is collected without consent is by websites themselves. As mentioned above, [data generated online](https://github.com/askootsky/IT115-Wiki/wiki/How-Online-Data-is-Compromised%2C-and-How-to-Minimize-the-Damage/_edit#data-generated-online) is the information you generate through the use of sites and apps. There are several kinds of trackers that may be used to record your activity, though this list is not exhaustive: [2](https://www.wired.com/story/wired-guide-personal-data-collection/) [6](https://www.washingtonpost.com/technology/2019/10/31/think-youre-anonymous-online-third-popular-websites-are-fingerprinting-you/)
 * Cookies
     * A bit of code deposited onto your browser that follows you across different sites
 * Session cookies
@@ -83,12 +83,12 @@ Many websites and apps will justify data collection by having a privacy policy. 
 
 ![](https://i.ibb.co/17Tw93B/Screen-Shot-2023-10-19-at-2-12-12-PM.png)
 
-The point here is that simply informing the public that data collection is a problem and then offering them privacy policies to accept or deny is not a practical solution that reflects how humans actually operate in the world. Considering that most people do not read or understand privacy policies, data collected under such policies should be considered uninformed data collection. Furthermore, many websites and apps are nearly necessary to function in today's world, so the idea that a user really has an option about whether they want to consent to the policy is questionable.
+The point here is that simply informing the public that data collection is a problem and then offering them privacy policies to accept or deny is not a practical solution that reflects how humans actually operate in the world. Considering that most people do not read or understand privacy policies, data collected under such policies should be considered uninformed data collection. Furthermore, many websites and apps are more or less necessary to function in today's world, so the idea that a user really has an option about whether they want to consent to the policy is questionable.
 
 Lastly, even 'legitimate' companies do not always stay within the legal lines when it comes to data collection. For example, in 2016 Verizon was fined $1.35 million by the FCC for using so-called 'supercookies,' cookies that are difficult or even impossible to clear from your browser. [9](https://iapp.org/news/a/verizon-settles-supercookie-case-with-fcc-fined-1-35m/)
 
 ### One Other Consideration
-While it's easy to criticize companies for collecting and selling personal data, we should keep in mind the economics at play. Companies like Meta provide apps and services like Facebook and Instagram at no-cost to the user. However, developing and maintaining websites and apps is not free; these companies *do* need to get revenue from somewhere, and they get it from monetizing user data. Meta's customers are not their users. Their customers are other companies who will pay for access to Meta's user data.
+While it's easy to criticize companies for collecting and selling personal data, we should keep in mind the economics at play. Companies like Meta provide apps and services like Facebook and Instagram at no-cost to the user. However, developing and maintaining web services costs time and money; these companies *do* need to get revenue from somewhere, and they get it from monetizing user data. Meta's customers are not their users. Their customers are other companies who will pay for access to Meta's user data.
 
 Put succinctly: If a service is free for you to use, then that means *you* are the product.
 
@@ -128,9 +128,9 @@ If you do want to use a VPN to anonymize yourself online, consider using the VPN
 ### Tor Browser
 Arguably the best method for nigh-anonymous web browsing is the Tor browser, a web browser developed by the nonprofit organization The Tor Project.
 
-Tor works similarly to a VPN, but instead of simply spoofing your IP address, Tor routes your traffic through 3 random servers in the entire Tor network before letting it out to the public Internet. [13](https://tb-manual.torproject.org/about/) To continue the mail metaphor, instead of having a PO Box, Tor is like having mail sent to three random addresses in the United States before having the mail finally sent to you.
+Tor works similarly to a VPN, but instead of simply spoofing your IP address, Tor routes your traffic through 3 random servers in the entire Tor network before letting it out to the public Internet. [13](https://tb-manual.torproject.org/about/) To continue the mail metaphor, instead of having a PO Box, Tor is like having mail sent to three different random addresses in the United States before having the mail finally sent to you.
 
-When using Tor, your ISP cannot track your activity, and the sites you access will not be able to identify you. Additionally, Tor is designed to also prevent other tactics like fingerprinting that a normal VPN cannot account for.
+When using Tor, your ISP cannot track your activity, and the sites you access will not be able to identify you. Additionally, Tor is designed to also prevent other tactics like fingerprinting that a normal VPN does not account for.
 
 However, while using Tor, you still need to keep in mind that you cannot log into any accounts nor can you directly download anything if you want to preserve your anonymity for the browsing session.
 
