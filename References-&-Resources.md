@@ -20,8 +20,8 @@
 * resource link
 
 ## The History of AI
-* resource link
-* resource link
+* Great Leadership with Jacob Morgan
+* 
 
 
 ## What is The Best Version Control System (VCS) For My Project And Why ‐ by Lee Welch
