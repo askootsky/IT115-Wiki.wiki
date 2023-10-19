@@ -27,10 +27,7 @@ some other points that need to be made that during the 1960s AI progress was dea
 
 ### resources 
 
-
-*** Bootstrap labs**
-**IBM Technology**
-**GreatL**eadership with Jacob Morgan
+**Great Leadership with Jacob Morgan**
 
 
 
