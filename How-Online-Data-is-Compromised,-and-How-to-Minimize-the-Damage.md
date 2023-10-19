@@ -61,6 +61,8 @@ For those curious, here is a chart taken from [privacyrights.org](https://privac
 
 ![](https://i.ibb.co/gPKgXHf/Screen-Shot-2023-10-18-at-10-51-05-PM.png)
 
+Perhaps the most memorable data breach in recent memory was the Cambridge Analytica case from 2018. Facebook agreed to give researcher Aleksandr Kogan access to user data under the impression the information would be used strictly for academic purposes. However, he later sold the information to Cambridge Analytica in violation of Facebook's policies, representing a form of 'Insider' breach. [10](https://time.com/5205314/facebook-cambridge-analytica-breach/)
+
 ### Uninformed Data Collection
 
 While uninformed data collection may not fall under a strict definition of 'compromised data,' it still represents a situation in which personal data we may not want known is being collected and used without consent. Furthermore, data collection is big business: in 2018, for example, American companies spent $19 billion on data acquisition and analysis. [2](https://www.wired.com/story/wired-guide-personal-data-collection/) So even though this activity is usually perfectly legal, the extent to which it occurs means it's worth having a critical eye.
@@ -83,7 +85,9 @@ Many websites and apps will justify data collection by having a privacy policy. 
 
 ![](https://i.ibb.co/17Tw93B/Screen-Shot-2023-10-19-at-2-12-12-PM.png)
 
-The point here is that simply informing the public that data collection is a problem and then offering them privacy policies to accept or deny is not a practical solution that reflects how humans actually operate in the world.
+The point here is that simply informing the public that data collection is a problem and then offering them privacy policies to accept or deny is not a practical solution that reflects how humans actually operate in the world. Considering that most people do not read or understand privacy policies, data collected under such policies should be considered uninformed data collection.
+
+Lastly, even 'legitimate' companies do not always stay within the legal lines when it comes to data collection. For example, in 2016 Verizon was fined $1.35 million by the FCC for using so-called 'supercookies,' cookies that are difficult or even impossible to clear from your browser. [9](https://iapp.org/news/a/verizon-settles-supercookie-case-with-fcc-fined-1-35m/)
 
 ### References
 
@@ -95,6 +99,8 @@ The point here is that simply informing the public that data collection is a pro
 6. https://www.washingtonpost.com/technology/2019/10/31/think-youre-anonymous-online-third-popular-websites-are-fingerprinting-you/
 7. https://www.pewresearch.org/internet/2023/10/18/views-of-data-privacy-risks-personal-data-and-digital-privacy-laws/
 8. https://www.pewresearch.org/internet/2023/10/18/a-deep-dive-into-online-privacy-choices/
+9. https://iapp.org/news/a/verizon-settles-supercookie-case-with-fcc-fined-1-35m/
+10. https://time.com/5205314/facebook-cambridge-analytica-breach/
 
 [Table of Contents](https://github.com/askootsky/IT115-Wiki/wiki/Table-Of-Contents)
 
