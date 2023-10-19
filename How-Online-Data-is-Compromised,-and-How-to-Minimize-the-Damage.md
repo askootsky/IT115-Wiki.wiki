@@ -140,7 +140,7 @@ Another way to keep your data safe is to think critically about which companies 
 However, often we do not have a practical option about whether to use a particular site or company, and this advice is only usable *after* a problem has occurred. Ideally, we'd like to be proactive about safeguarding out data.
 
 ### Engage in Political Activism
-As mentioned in the section on [uninformed data collection](https://github.com/askootsky/IT115-Wiki/wiki/How-Online-Data-is-Compromised%2C-and-How-to-Minimize-the-Damage/_edit#uninformed-data-collection), personal data collection and monetization is largely legal.
+As mentioned in the section on [uninformed data collection](https://github.com/askootsky/IT115-Wiki/wiki/How-Online-Data-is-Compromised,-and-How-to-Minimize-the-Damage#uninformed-data-collection), personal data collection and monetization is largely legal.
 
 Instead of engaging in an escalating arms race between users and data companies, we can instead apply political pressure to legislators to regulate when and how data is collected and used. We know this is possible because the European Union, in contrast to the United States, has already passed several pieces of legislation aimed at giving European citizens the right to control their personal data. [14](https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en)
 
