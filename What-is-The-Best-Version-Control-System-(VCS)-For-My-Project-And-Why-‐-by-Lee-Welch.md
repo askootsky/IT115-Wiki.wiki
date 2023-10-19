@@ -3,7 +3,7 @@
 <p> Before exploring which Version Control System is best, we should first establish what a Version Control System is. Version control software, also known as revision control or source control systems, is used to track changes to software development projects, and allow team members to change and collaborate on the same files. Version control software allows developers to work simultaneously on code and isolate their own work through branches.
 
 <h2> Overview of Some of the Most Popular VCS</h2>
-<p> In order to select the best VCS for a project, it's important to understand the advantages and disadvantages of each.</p>
+<p><i> In order to select the best VCS for a project, it's important to understand the advantages and disadvantages of each.</i></p>
  
 <h4>Git</h4> <img align="right" width="150" height="51" src="https://git-scm.com/images/logos/1color-orange-lightbg@2x.png">
 <p>Git is an open-source and widely used distributed version control system. Initially created by Linus Torvalds to manage the development of the Linux kernel, it has over time become one of the software industry’s most popular version control systems. Git provides tools for committing changes, branching, and merging code. Git branches are fast and easy to merge while collaborating with other developers, as well as creating and managing repositories of their source code. With its distributed model, developers can work independently on code and merge their changes later.</p>
