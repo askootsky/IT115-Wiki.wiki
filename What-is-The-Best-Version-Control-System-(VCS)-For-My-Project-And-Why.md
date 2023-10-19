@@ -1,4 +1,5 @@
 <h1> Selecting the best VCS </h1>
+by Lee Welch
 <h2> What is a Version Control System?
 <p> Before exploring which Version Control System is best, we should first establish what a Version Control System is. Version control software, also known as revision control or source control systems, is used to track changes to software development projects, and allow team members to change and collaborate on the same files. Version control software allows developers to work simultaneously on code and isolate their own work through branches.
 
