@@ -15,3 +15,7 @@ by Lee Welch
 ***
 
 [Home](https://github.com/askootsky/IT115-Wiki/wiki)
+
+[References and Resources](https://github.com/askootsky/IT115-Wiki/wiki/References-&-Resources#references-and-resources)
+
+[Contact Us](https://github.com/askootsky/IT115-Wiki/wiki/Contact-Information)
