@@ -18,7 +18,7 @@
 <li>Steeper learning curve for beginners</li>
 <li>Limited GUI options</li>
 </ul>
-<p><b>Why use Git?</b>Use Git when you need numerous contributors to work in parallel, where you expect lots of potential merge conflicts, and when you need contributors to be able to work locally offline. Because it handles merge conflicts, Git makes sense for most open-source projects, where contributors often work without external coordination. Git shines in a wide range of environments with complex codebases and distributed teams.</p>
+<p><b>Why use Git?</b> Use Git when you need numerous contributors to work in parallel, where you expect lots of potential merge conflicts, and when you need contributors to be able to work locally offline. Because it handles merge conflicts, Git makes sense for most open-source projects, where contributors often work without external coordination. Git shines in a wide range of environments with complex codebases and distributed teams.</p>
 
 
 <h4>SVN (Apache Subversion)</h4> <img align="right" width="166" height="112" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU">
@@ -40,7 +40,7 @@
 
 <h4>Mercurial</h4>
 <img align="right" width="213" height="132" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAwTtQ_xa8zOb1rGca6tVVyLiA8_ZE6ST0Q&usqp=CAU">
-<p align="left">Matt Mackall, the creator of Mercurial, announced the project on April 19, 2005, in response to the announcement by Bitmover that they were withdrawing the free version of BitKeeper. The Linux kernel project had used BitKeeper for version control, and the loss of the free version prompted Mackall to create a replacement system. Mercurial was developed as a distributed version control system and is written in Python with similar aims to Git, initiated by Linus Torvalds just a few days earlier. Both Git and Mercurial have since become popular choices for version control in software development projects. Mercurial distributed nature allows for more flexibility and robustness in collaborative development. Every developer has a complete copy of their code repository, including the entire history of changes. The advanced branching and merging capabilities make it easier for developers to manage changes and work on multiple project versions simultaneously. The integrated web interface also simplifies the process of accessing and sharing project data.</p>
+<p align="left">Mercurial was developed as a distributed version control system and is written in Python with similar aims to Git, initiated by Linus Torvalds just a few days earlier. Mercurial has since become a popular choice for version control in software development projects. The distributed nature allows for more flexibility and robustness in collaborative development. Every developer has a complete copy of their code repository, including the entire history of changes. The advanced branching and merging capabilities make it easier for developers to manage changes and work on multiple project versions simultaneously. The integrated web interface also simplifies the process of accessing and sharing project data.</p>
 <p><b>Pros</b></p>
 <ul>
 <li>Easy to learn and use</li>
@@ -52,7 +52,7 @@
 <li>Less popular than Git</li>
 <li>Limited third-party integrations</li>
 </ul>
-<p><b>Why use Mercurial?</b> While Mercurial is a Distributed VCS like Git, it has many strengths that may make it a better choice for some projects. Mercurial's big advantage is that it’s easy to learn and use, which is useful for less-technical content contributors. The syntax is simpler, and the documentation is easier to understand. Furthermore, it works the way a tool should — you don’t think about it while using it. Mercurial is safer for less experienced users because it doesn’t allow you to change history. You can only change your last commit with “hg commit – amend”
+<p><b>Why use Mercurial?</b> Use Mercurial when you need a VCS that's easy to learn and use, and if there are less-technical content contributors on a project. The syntax is simpler, and the documentation is easier to understand. It has intuitive GUI and works the way a tool should — you don’t think about it while using it. Mercurial is safer for less experienced users because it doesn’t allow you to change history. You can only change your last commit with “hg commit – amend”.
  </p>
 
 
