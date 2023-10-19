@@ -1,9 +1,13 @@
 <h1> Selecting the best VCS </h1>
 <h2> What is a Version Control System?
-<p> Before exploring which Version Control System is best, we should first establish what a Version Control System is. Version control software, also known as revision control or source control systems, is used to track changes to software development projects, and allow team members to change and collaborate on the same files. Version control software allows developers to work simultaneously on code and isolate their own work through branches. 
+<p> Before exploring which Version Control System is best, we should first establish what a Version Control System is. Version control software, also known as revision control or source control systems, is used to track changes to software development projects, and allow team members to change and collaborate on the same files. Version control software allows developers to work simultaneously on code and isolate their own work through branches.
 
-<h2> What are the most popular Version Control Systems in 2023?</h2>
+<h2>Which VCS is the best choice?</h2>
+<p>The best VCS is entirely dependent on the project and the preferences of the user. </p>
 
+<h2> Overview of the Most Widely Used VCS</h2>
+<p> In order to select the best VCS for a project, it's important to understand the advantages and disadvantages of each.</p>
+ 
 <h4>Git</h4> <img align="right" width="150" height="51" src="https://git-scm.com/images/logos/1color-orange-lightbg@2x.png">
 <p>Git is an open-source and widely used distributed version control system. Linus Torvalds initially created it in 2005 to manage the development of the Linux kernel. Yet, over time, it became one of the software industry’s most popular version control systems. Git provides tools for committing changes, branching, and merging code. Git branches are cheap and easy to merge while collaborating with other developers, as well as creating and managing repositories of their source code. With its distributed model, developers can work independently on code and merge their changes later.</p>
 <p>Pros</p>
@@ -17,6 +21,7 @@
 <li>Steeper learning curve for beginners</li>
 <li>Limited GUI options</li>
 </ul>
+<p><b>Best for:</b> oo </p>
 
 <h4>SVN (Apache Subversion)</h4> <img align="right" width="111" height="75" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU">
 <p align="left">Apache Subversion (commonly referred to as SVN) was developed by the Apache Software Foundation. SVN is a centralized version control system that allows developers to manage changes to their software projects over time. It is distributed under the Apache License, an open-source license allowing users to use, modify and distribute the software freely. Subversion helps developers to manage their source code, documentation, and other digital assets. It enables multiple developers to collaborate on the same codebase simultaneously and provides a centralized repository for storing all code versions. This makes it easier to manage changes, collaborate with others, and maintain a clear history of all modifications made to the code.</p>
@@ -32,7 +37,7 @@
 <li>Centralized model can limit collaboration</li>
 <li>Slower performance with large repositories</li>
 </ul>
-
+<p><b>Best for:</b> oo </p>
 
 
 
@@ -51,7 +56,7 @@
 <li>Less popular than Git</li>
 <li>Limited third-party integrations</li>
 </ul>
-
+<p><b>Best for:</b> oo </p>
 
 Perforce Helix Core
 
@@ -69,10 +74,7 @@ Perforce Helix Core
 <li>Development has slowed down</li>
 <li>Smaller community and fewer resources</li>
 </ul>
-
-
-<h2>Which VCS is Best for My Project?</h2>
-<p>
+<p><b>Best for:</b> oo </p>
 
 
 <h3> Sources</h3>
