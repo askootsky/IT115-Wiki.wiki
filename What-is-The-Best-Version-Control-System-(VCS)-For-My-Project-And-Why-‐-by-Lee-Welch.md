@@ -77,14 +77,13 @@ Perforce Helix Core
 
 <h3> Sources</h3>
 
-<a href="https://www.g2.com/categories/version-control-software
-">G2</a> 
+[G2](https://www.g2.com/categories/version-control-software)
 
-<a href="https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/
-" target="_blank">Stack Overflow</a> 
+[Stack Overflow](https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/)
 
-<a href="https://www.sitepoint.com/best-free-version-control-software/" target="_blank">Sitepoint</a> 
+[Sitepoint](https://www.sitepoint.com/best-free-version-control-software)
 
+<hr>
 
 [Table of Contents](https://github.com/askootsky/IT115-Wiki/wiki/Table-Of-Contents)
 
