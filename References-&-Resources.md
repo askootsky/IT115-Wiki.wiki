@@ -21,8 +21,6 @@
 
 ## The History of AI
 * Great Leadership with Jacob Morgan
-* 
-
 
 ## What is The Best Version Control System (VCS) For My Project And Why ‐ by Lee Welch
 * [Atlassian](https://www.atlassian.com/git/tutorials/why-git#:~:text=In%20addition%2C%20Git%20is%20very,your%20own%20open%20source%20code.)
