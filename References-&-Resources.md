@@ -33,8 +33,7 @@
 ***
 
 ## The Evolution of Windows
-* resource link
-* resource link
+
 
 ***
 
