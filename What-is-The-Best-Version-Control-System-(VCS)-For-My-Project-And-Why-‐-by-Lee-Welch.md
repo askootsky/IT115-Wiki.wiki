@@ -5,11 +5,11 @@
 <h2>Which VCS is the best choice?</h2>
 <p>The best VCS is entirely dependent on the project and the preferences of the user. </p>
 
-<h2> Overview of the Most Widely Used VCS</h2>
+<h2> Overview of Some of the Most Popular VCS</h2>
 <p> In order to select the best VCS for a project, it's important to understand the advantages and disadvantages of each.</p>
  
 <h4>Git</h4> <img align="right" width="150" height="51" src="https://git-scm.com/images/logos/1color-orange-lightbg@2x.png">
-<p>Git is an open-source and widely used distributed version control system. Linus Torvalds initially created it in 2005 to manage the development of the Linux kernel. Yet, over time, it became one of the software industry’s most popular version control systems. Git provides tools for committing changes, branching, and merging code. Git branches are cheap and easy to merge while collaborating with other developers, as well as creating and managing repositories of their source code. With its distributed model, developers can work independently on code and merge their changes later.</p>
+<p>Git is an open-source and widely used distributed version control system. Initially created by Linus Torvalds to manage the development of the Linux kernel, it has over time become one of the software industry’s most popular version control systems. Git provides tools for committing changes, branching, and merging code. Git branches are fast and easy to merge while collaborating with other developers, as well as creating and managing repositories of their source code. With its distributed model, developers can work independently on code and merge their changes later.</p>
 <p>Pros</p>
 <ul>
 <li>Widely used and well-supported</li>
@@ -21,7 +21,7 @@
 <li>Steeper learning curve for beginners</li>
 <li>Limited GUI options</li>
 </ul>
-<p><b>Best for:</b> oo </p>
+<p><b>Best for:</b> Projects where collaborators would benefit from the full local history and ability to work offline that the distributed model provides, projects with a focus on collaboration, and projects   </p>
 
 <h4>SVN (Apache Subversion)</h4> <img align="right" width="111" height="75" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQq-KvNlF4Z5QCry1WFHIzLEytjiTJ9AEKUQ&usqp=CAU">
 <p align="left">Apache Subversion (commonly referred to as SVN) was developed by the Apache Software Foundation. SVN is a centralized version control system that allows developers to manage changes to their software projects over time. It is distributed under the Apache License, an open-source license allowing users to use, modify and distribute the software freely. Subversion helps developers to manage their source code, documentation, and other digital assets. It enables multiple developers to collaborate on the same codebase simultaneously and provides a centralized repository for storing all code versions. This makes it easier to manage changes, collaborate with others, and maintain a clear history of all modifications made to the code.</p>
@@ -32,12 +32,12 @@
 <li>Mature and stable</li>
 <li>Excellent GUI options</li>
 </ul>
-<p>Cons of Subversion</p>
+<p>Cons</p>
 <ul>
 <li>Centralized model can limit collaboration</li>
 <li>Slower performance with large repositories</li>
 </ul>
-<p><b>Best for:</b> oo </p>
+<p><b>Best for:</b> Projects that prioritize GUI, smaller repositories, and projects </p>
 
 
 
@@ -58,8 +58,6 @@
 </ul>
 <p><b>Best for:</b> oo </p>
 
-Perforce Helix Core
-
 <h4>Bazaar</h4>
 <img align="right" width="111" height="113.5" src="https://i.imgur.com/OHrNezK.png">
 <p>Bazaar is a distributed version control system that allows developers to manage project changes over time. Canonical – the company behind the Ubuntu Linux distribution initially developed this software, and now the Bazaar team maintains the same.In Bazaar, the entire repository is distributed among all the developers with a working copy. Each developer has their local copy of the repository, and changes can be made independently without affecting the main codebase until they are merged. Bazaar allows users to work with both centralized and decentralized workflows. It supports remote branches and local branches, allowing developers to work in a distributed fashion while still being able to collaborate on a central repository.</p>
@@ -74,7 +72,7 @@ Perforce Helix Core
 <li>Development has slowed down</li>
 <li>Smaller community and fewer resources</li>
 </ul>
-<p><b>Best for:</b> oo </p>
+<p><b>Best for:</b>  </p>
 
 
 <h3> Sources</h3>
@@ -84,6 +82,8 @@ Perforce Helix Core
 [Stack Overflow](https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/)
 
 [Sitepoint](https://www.sitepoint.com/best-free-version-control-software)
+
+[Atlassian](https://www.atlassian.com/git/tutorials/why-git#:~:text=In%20addition%2C%20Git%20is%20very,your%20own%20open%20source%20code.)
 
 <hr>
 
