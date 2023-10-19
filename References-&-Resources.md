@@ -1,6 +1,6 @@
 # References and Resources
 
-## Artificial intelligence today and the future
+## Artificial Intelligence: Today and the Future
 * resource 1 link
 * resource 2 link
 
@@ -34,7 +34,7 @@
 ## The History of AI
 * Great Leadership with Jacob Morgan
 
-## What is The Best Version Control System (VCS) For My Project And Why ‐ by Lee Welch
+## What is The Best Version Control System (VCS) For My Project And Why
 * [Atlassian](https://www.atlassian.com/git/tutorials/why-git#:~:text=In%20addition%2C%20Git%20is%20very,your%20own%20open%20source%20code.)
 * [G2](https://www.g2.com/categories/version-control-software)
 * [Linode](https://www.linode.com/docs/guides/svn-vs-git/)
