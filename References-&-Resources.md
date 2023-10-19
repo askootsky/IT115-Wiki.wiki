@@ -5,8 +5,20 @@
 * resource 2 link
 
 ## How Online Data is Compromised, and How to Minimize the Damage
-* resource 3 link
-* resource 4 link
+1. https://commission.europa.eu/law/law-topic/data-protection/reform/what-personal-data_en
+2. https://www.wired.com/story/wired-guide-personal-data-collection/
+3. https://www.ibm.com/topics/data-breach
+4. https://privacyrights.org/data-breaches
+5. https://www.vice.com/en/article/bjpx3w/what-are-data-brokers-and-how-to-stop-my-private-data-collection
+6. https://www.washingtonpost.com/technology/2019/10/31/think-youre-anonymous-online-third-popular-websites-are-fingerprinting-you/
+7. https://www.pewresearch.org/internet/2023/10/18/views-of-data-privacy-risks-personal-data-and-digital-privacy-laws/
+8. https://www.pewresearch.org/internet/2023/10/18/a-deep-dive-into-online-privacy-choices/
+9. https://iapp.org/news/a/verizon-settles-supercookie-case-with-fcc-fined-1-35m/
+10. https://time.com/5205314/facebook-cambridge-analytica-breach/
+11. https://www.forbes.com/advisor/business/are-password-managers-safe/
+12. https://www.howtogeek.com/753661/vpn-myths-debunked-what-vpns-can-and-cannot-do/
+13. https://tb-manual.torproject.org/about/
+14. https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en
 
 ## The Difference Between High-Level and Low-Level Language Sources
 * [Java T Point Source #1](https://www.javatpoint.com/what-is-a-low-level-language)
