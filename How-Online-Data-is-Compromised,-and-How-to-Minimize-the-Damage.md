@@ -148,6 +148,8 @@ There's no reason that we cannot achieve similar political gains in the United S
 
 ![](https://i.ibb.co/LnydSJC/Screen-Shot-2023-10-19-at-3-23-44-PM.png)
 
+***
+
 ### References
 
 1. https://commission.europa.eu/law/law-topic/data-protection/reform/what-personal-data_en
