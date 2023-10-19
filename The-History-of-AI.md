@@ -1,3 +1,7 @@
+# The History of AI
+
+By Abraham Sampson Kie
+
  1950 **Allen Touring** started the Touring Test which means the imatation test , the ability to exhibit human intelligence through a computer
 
  **Allan Assenoff** created the Laws of robotics
