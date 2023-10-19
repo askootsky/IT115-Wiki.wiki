@@ -8,7 +8,7 @@
 
  In **1961** the first robot was introduced to a GM "**General Motors** " assembly line. Shortly after that the first AI demonstration occurred that understood natural language. **1965** saw the first chatbot named "**Eliza**" this was considered a break through to AI. A few years later in the early **1970s** the first autonomous vehicle was created at a Stanford AI lab. Moving into the 1980s more toward the end to the generation **Carnegie Mellon **creates the first autonomous vehicle using a neuron network.
 
- Toward the later **1990s** IBM a robot beats a chess player by the name of **Gary Cabaret** at a game of chess . A few years later  **Sony** introduces the first **AI** robot animal by the name of **IBO** this was considered the first mechanical robot that had human animal like interactions. **DARPA** which stands for "**Defense Advanced Research Projects Agency**" introduces the first automous vehicle challenge.
+ Toward the later **1990s** IBM a robot beats a chess player by the name of Gary Cabaret at a game of chess . A few years later  **Sony** introduces the first **AI** robot animal by the name of **IBO** this was considered the first mechanical robot that had human animal like interactions. **DARPA** which stands for "**Defense Advanced Research Projects Agency**" introduces the first automous vehicle challenge.
 
  In the late **2000's** Google introduced the first **AI** driving car. Early into the **2010's** narrative science creates the ability to write reports. Shortly after in **2011 **IBM's "**Watson**" which is a computer that can answer questions posed in a natural language beat a **Jeopardy** challenge. This was first ever in history. 
 
