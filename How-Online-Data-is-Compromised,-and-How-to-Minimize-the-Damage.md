@@ -144,7 +144,7 @@ As mentioned in the section on [uninformed data collection](https://github.com/a
 
 Instead of engaging in an escalating arms race between users and data companies, we can instead apply political pressure to legislators to regulate when and how data is collected and used. We know this is possible because the European Union, in contrast to the United States, has already passed several pieces of legislation aimed at giving European citizens the right to control their personal data. [14](https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en)
 
-There's no reason that we cannot achieve similar political gains in the United States, especially when we consider, as mentioned [above](https://github.com/askootsky/IT115-Wiki/wiki/How-Online-Data-is-Compromised%2C-and-How-to-Minimize-the-Damage/_edit#uninformed-data-collection), there is an incredibly high-level of bi-partisan support for government action on this issue! [7](https://www.pewresearch.org/internet/2023/10/18/views-of-data-privacy-risks-personal-data-and-digital-privacy-laws/)
+There's no reason that we cannot achieve similar political gains in the United States, especially when we consider, as mentioned [above](https://github.com/askootsky/IT115-Wiki/wiki/How-Online-Data-is-Compromised,-and-How-to-Minimize-the-Damage#uninformed-data-collection), there is an incredibly high-level of bi-partisan support for government action on this issue! [7](https://www.pewresearch.org/internet/2023/10/18/views-of-data-privacy-risks-personal-data-and-digital-privacy-laws/)
 
 ![](https://i.ibb.co/LnydSJC/Screen-Shot-2023-10-19-at-3-23-44-PM.png)
 
