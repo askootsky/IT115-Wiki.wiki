@@ -1,5 +1,5 @@
 <h1> The Difference Between High-Level and Low-Level Languages </h1>
-
+by Keiffer Tan
 <h2> Low Level Languages </h2>
 
 <p> Low-level programming language is very close to writing actual machine instructions. The functions in the language map closely to the processor instructions, which means that there is very little or no abstraction of programming ideas. Low-level code is often cryptic in comparison to high-level languages, and it is more difficult to understand the programming due to its unreadability. </p>
