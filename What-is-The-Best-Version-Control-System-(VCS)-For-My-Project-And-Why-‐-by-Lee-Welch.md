@@ -81,7 +81,7 @@ Perforce Helix Core
 ">G2</a> 
 
 <a href="https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/
-">Stack Overflow</a> 
+" target="_blank">Stack Overflow</a> 
 
 <a href="https://www.sitepoint.com/best-free-version-control-software/" target="_blank">Sitepoint</a> 
 
