@@ -55,7 +55,7 @@ There are many ways this can happen:
 * Unknown (UNKN)
     * A data breach occurred, but the process is unknown
 
-For those curious, here is a chart taken from [privacyrights.org](https://privacyrights.org/data-breaches) showing how many times each of the above kinds of breaches have been publicly reported within the United States between February 2005 — February 2022:
+For those curious, here is a chart taken from [privacyrights.org](https://privacyrights.org/data-breaches) showing how many times each of the above kinds of breaches have been publicly reported within the United States between February 2005 and February 2022:
 
 ![](https://i.ibb.co/gPKgXHf/Screen-Shot-2023-10-18-at-10-51-05-PM.png)
 
