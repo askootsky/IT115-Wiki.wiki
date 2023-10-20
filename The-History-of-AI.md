@@ -1,4 +1,4 @@
-* 
+1. 1. * 
 ***
 
 ***
@@ -37,6 +37,7 @@ some other points that need to be made that during the 1960s AI progress was dea
 
 **Great Leadership with Jacob Morgan**
 * thigh ,dflj d ,fl ddl ,* fdfjddfkdjfd,jfdkfdlfjdlfjd
+1. dfdfndf,dffdf,fdfjdfd
 
 
 
