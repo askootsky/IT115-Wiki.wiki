@@ -1,6 +1,6 @@
 # The History of AI
 
-By Abraham Sampson Kie
+By Abraham Sampson
 
  1950 **Allen Touring** started the Touring Test which means the imatation test , the ability to exhibit human intelligence through a computer
 
