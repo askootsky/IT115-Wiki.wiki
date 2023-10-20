@@ -1,4 +1,4 @@
-
+* 
 ***
 
 ***
@@ -36,6 +36,7 @@ some other points that need to be made that during the 1960s AI progress was dea
 ### resources 
 
 **Great Leadership with Jacob Morgan**
+* thigh ,dflj d ,fl ddl 
 
 
 
