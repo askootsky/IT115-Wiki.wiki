@@ -34,7 +34,7 @@ some other points that need to be made that during the 1960s AI progress was dea
 
 **References**
 
-[this is a description](https://www.youtube.com/watch?v=eJojC3lSkwg)
+![](https://www.youtube.com/watch?v=eJojC3lSkwg)
 
 
 
