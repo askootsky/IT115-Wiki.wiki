@@ -34,11 +34,7 @@ some other points that need to be made that during the 1960s AI progress was dea
 
 
 ### resources 
-
-**Great Leadership with Jacob Morgan**
-1. fldfdfl 
-1. dlfddfdf
-1. fdfdffd
+[](https://www.youtube.com/watch?v=eJojC3lSkwg)
 
 
 
