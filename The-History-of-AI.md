@@ -34,7 +34,10 @@ some other points that need to be made that during the 1960s AI progress was dea
 
 **References**
 
-![](https://www.youtube.com/watch?v=eJojC3lSkwg)
+
+![](https://github.com/askootsky/IT115-Wiki/wiki/The-History-of-AI/_edit)
+
+
 
 
 
