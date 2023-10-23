@@ -1,4 +1,4 @@
-1. 1. * 
+1. 1. 1. * 
 ***
 
 ***
@@ -34,6 +34,7 @@ some other points that need to be made that during the 1960s AI progress was dea
 
 **References**
 * [https://www.youtube.com/watch?v=056v4OxKwlI](https://www.youtube.com/watch?v=056v4OxKwlI)
+* 
 
 
 
