@@ -28,8 +28,7 @@ Other pioneers in **AI** which were referred to as the father of **AI** was a yo
 
 some other points that need to be made that during the 1960s AI progress was dead and theories had not been challenged and computer could only do simple things.
 
-****Jeffrey Hinton** in the early **1970s** played around with multiple neurons that were represented by weight which helps the strength in connections between the neurons. Activity on the neurons would use an equation which would send out an output if the weight is big enough then there would be an output if not then there would be a negative effect. This test help prove the reason why **Rosenblatt's** theory did not make much progress in the AI world was because there weren't multiple layers which in Hintons experiment made far more progress with **AI**.**
-
+****Jeffrey Hinton** in the early **1970s** played around with multiple neurons that were represented by weight which helps the strength in connections between the neurons. Activity on the neurons would use an equation which would send out an output if the weight is big enough then there would be an output if not then there would be a negative effect. This test help prove the reason why **Rosenblatt's** theory did not make much progress in the AI world was because there weren't multiple layers which in Hintons experiment made far more progress with **AI**. 
 **References**
 * [https://www.youtube.com/watch?v=056v4OxKwlI](https://www.youtube.com/watch?v=056v4OxKwlI)
 * [https://www.youtube.com/watch?v=G2KD6KmHuZ0](https://www.youtube.com/watch?v=G2KD6KmHuZ0)
