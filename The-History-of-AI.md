@@ -1,5 +1,3 @@
-[https://www.youtube.com/watch?v=G2KD6KmHuZ0](https://www.youtube.com/watch?v=G2KD6KmHuZ0)1. 1. 1. * 
-***
 
 ***
 # The History of AI
