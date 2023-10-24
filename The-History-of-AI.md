@@ -18,7 +18,7 @@ By Abraham Sampson
 
  Toward the later **1990s** IBM a robot beats a chess player by the name of Gary Cabaret at a game of chess . A few years later  **Sony** introduces the first **AI** robot animal by the name of **IBO** this was considered the first mechanical robot that had human animal like interactions. **DARPA** which stands for "**Defense Advanced Research Projects Agency**" introduces the first automous vehicle challenge.
 
- In the late **2000's** Google introduced the first **AI** driving car. Early into the **2010's** narrative science creates the ability to write reports. Shortly after in **2011 **IBM's "**Watson**" which is a computer that can answer questions posed in a natural language beat a **Jeopardy** challenge. This was first ever in history. 
+ In the late **2000's** Google introduced the first **AI** driving car. Early into the **2010's** narrative science creates the ability to write reports. Shortly after in **2011** IBM's "**Watson**" which is a computer that can answer questions posed in a natural language beat a **Jeopardy** challenge. This was first ever in history. 
 
 In **2011** Siri,Google and Cortana which are voice responsive softwares were considered very mainstream but many conversations were brought up regarding since it is  AI and privacy issues should be considered. **Apple** set the standard by designing the software to not be able to read the messages and by using end to end encryption this prevents any 3rd parties from interfering with the content. 
 
